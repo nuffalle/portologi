@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Developer Kreatif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor Custom -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Background Particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-bracket">&lt;</span>
+                Portofolio
+                <span class="logo-bracket">/&gt;</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#skills" class="nav-link">Keahlian</a></li>
+                <li><a href="#projects" class="nav-link">Proyek</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="profile-wrapper">
+                    <div class="profile-image">
+                        <div class="profile-circle">
+                            <span class="profile-emoji">👨‍💻</span>
+                        </div>
+                        <div class="profile-ring"></div>
+                        <div class="profile-ring-2"></div>
+                    </div>
+                </div>
+                <div class="hero-text">
+                    <span class="hero-greeting">Halo, Saya</span>
+                    <h1 class="hero-title">
+                        <span class="title-line">Developer</span>
+                        <span class="title-line">Kreatif</span>
+                    </h1>
+                    <div class="typing-container">
+                        <span class="typing-text">Full Stack Developer</span>
+                        <span class="cursor-blink">|</span>
+                    </div>
+                    <p class="hero-description">Menciptakan pengalaman digital yang luar biasa dengan teknologi modern dan desain yang memukau</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Lihat Karya</span>
+                            <i class="arrow">→</i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <span>Hubungi Saya</span>
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" data-tooltip="Email">
+                            <span>📧</span>
+                        </a>
+                        <a href="#" class="social-icon" data-tooltip="LinkedIn">
+                            <span>💼</span>
+                        </a>
+                        <a href="#" class="social-icon" data-tooltip="GitHub">
+                            <span>🐙</span>
+                        </a>
+                        <a href="#" class="social-icon" data-tooltip="WhatsApp">
+                            <span>📱</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01.</span>
+                <h2 class="section-title">Tentang Saya</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image-wrapper">
+                    <div class="about-card">
+                        <div class="card-glow"></div>
+                        <div class="about-image-container">
+                            <div class="code-snippet">
+                                <div class="code-line"><span class="keyword">const</span> developer = {</div>
+                                <div class="code-line indent">name: <span class="string">"Developer"</span>,</div>
+                                <div class="code-line indent">passion: <span class="string">"Coding"</span>,</div>
+                                <div class="code-line indent">skills: [<span class="string">"Web"</span>, <span class="string">"Mobile"</span>]</div>
+                                <div class="code-line">}</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="highlight-text">Saya adalah seorang developer yang passionate dalam menciptakan aplikasi web yang menarik dan user-friendly.</p>
+                    <p>Dengan pengalaman dalam berbagai teknologi modern, saya selalu berusaha menghadirkan solusi terbaik untuk setiap proyek. Fokus saya adalah mengembangkan produk yang tidak hanya terlihat bagus, tetapi juga memberikan pengalaman pengguna yang luar biasa.</p>
+                    <div class="about-stats-grid">
+                        <div class="stat-box">
+                            <div class="stat-icon">⏱️</div>
+                            <h3 class="stat-number" data-target="3">0</h3>
+                            <p>Tahun Pengalaman</p>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-icon">🚀</div>
+                            <h3 class="stat-number" data-target="50">0</h3>
+                            <p>Proyek Selesai</p>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-icon">😊</div>
+                            <h3 class="stat-number" data-target="30">0</h3>
+                            <p>Klien Puas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02.</span>
+                <h2 class="section-title">Keahlian</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-color="#61dafb">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-front">
+                            <div class="skill-icon">💻</div>
+                            <h3>Frontend Development</h3>
+                        </div>
+                        <div class="skill-card-back">
+                            <h4>Technologies</h4>
+                            <div class="skill-list">
+                                <span class="skill-item">HTML5</span>
+                                <span class="skill-item">CSS3</span>
+                                <span class="skill-item">JavaScript</span>
+                                <span class="skill-item">React</span>
+                                <span class="skill-item">Vue.js</span>
+                                <span class="skill-item">Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-color="#68a063">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-front">
+                            <div class="skill-icon">⚙️</div>
+                            <h3>Backend Development</h3>
+                        </div>
+                        <div class="skill-card-back">
+                            <h4>Technologies</h4>
+                            <div class="skill-list">
+                                <span class="skill-item">Node.js</span>
+                                <span class="skill-item">Express</span>
+                                <span class="skill-item">Python</span>
+                                <span class="skill-item">PHP</span>
+                                <span class="skill-item">MySQL</span>
+                                <span class="skill-item">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-color="#f24e1e">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-front">
+                            <div class="skill-icon">🎨</div>
+                            <h3>UI/UX Design</h3>
+                        </div>
+                        <div class="skill-card-back">
+                            <h4>Tools</h4>
+                            <div class="skill-list">
+                                <span class="skill-item">Figma</span>
+                                <span class="skill-item">Adobe XD</span>
+                                <span class="skill-item">Photoshop</span>
+                                <span class="skill-item">Illustrator</span>
+                                <span class="skill-item">Wireframing</span>
+                                <span class="skill-item">Prototyping</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-color="#0088cc">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-front">
+                            <div class="skill-icon">📱</div>
+                            <h3>Mobile Development</h3>
+                        </div>
+                        <div class="skill-card-back">
+                            <h4>Frameworks</h4>
+                            <div class="skill-list">
+                                <span class="skill-item">React Native</span>
+                                <span class="skill-item">Flutter</span>
+                                <span class="skill-item">iOS</span>
+                                <span class="skill-item">Android</span>
+                                <span class="skill-item">Ionic</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03.</span>
+                <h2 class="section-title">Proyek Terbaru</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-container">
+                <div class="project-card featured">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                        <div class="project-icon">🛒</div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Featured</span>
+                        <h3>E-Commerce Platform</h3>
+                        <p>Platform belanja online lengkap dengan sistem pembayaran, manajemen produk, dan dashboard admin yang powerful</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <span>Live Demo</span>
+                                <i>↗</i>
+                            </a>
+                            <a href="#" class="project-link">
+                                <span>GitHub</span>
+                                <i>🐙</i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                        <div class="project-icon">📱</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Social Media App</h3>
+                        <p>Aplikasi media sosial dengan fitur real-time messaging dan berbagi konten</p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                            <span>Redux</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <span>View Project</span>
+                                <i>→</i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                        <div class="project-icon">📊</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Analytics Dashboard</h3>
+                        <p>Dashboard untuk visualisasi data dengan grafik interaktif dan real-time updates</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>D3.js</span>
+                            <span>Chart.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <span>View Project</span>
+                                <i>→</i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                        <div class="project-icon">🎵</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Music Streaming App</h3>
+                        <p>Platform streaming musik dengan playlist personal dan rekomendasi cerdas</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Spotify API</span>
+                            <span>WebAudio</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <span>View Project</span>
+                                <i>→</i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04.</span>
+                <h2 class="section-title">Mari Terhubung</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Mari Bekerja Sama!</h3>
+                    <p>Saya terbuka untuk proyek baru, kolaborasi, atau sekadar ngobrol tentang teknologi. Jangan ragu untuk menghubungi saya!</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">📧</div>
+                            <div class="method-details">
+                                <strong>Email</strong>
+                                <a href="mailto:naufaldarmawan7@gmail.com">naufaldarmawan7@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">📱</div>
+                            <div class="method-details">
+                                <strong>WhatsApp</strong>
+                                <a href="tel:+6281234567890">+62 812-3456-7890</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">📍</div>
+                            <div class="method-details">
+                                <strong>Lokasi</strong>
+                                <span>Indonesia</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Nama</label>
+                            <input type="text" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Subjek</label>
+                        <input type="text" placeholder="Proyek Kerjasama" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Pesan</label>
+                        <textarea rows="5" placeholder="Ceritakan tentang proyek Anda..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Kirim Pesan</span>
+                        <i>✈️</i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span>&lt;Portofolio/&gt;</span>
+                </div>
+                <p class="footer-text">Dibuat dengan ❤️ dan ☕ oleh Developer</p>
+                <div class="footer-social">
+                    <a href="#">📧</a>
+                    <a href="#">💼</a>
+                    <a href="#">🐙</a>
+                    <a href="#">📱</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Portofolio Developer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
